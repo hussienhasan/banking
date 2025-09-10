@@ -1,9 +1,10 @@
 import HeaderBox from '@/components/headerbox'
+import { RightSideBar } from '@/components/RightSideBar'
 import TotalBalanceBox from '@/components/TotalBalanceBox'
 import React from 'react'
 
 const Home = () => {
-  const loggedIn ={firstName : "Hussien"}
+  const loggedIn ={firstName : "Hussien" ,lastName:"Hasan" , email:"hussien@armiti.ae"}
   return (
     <section className='home'>
       <div className='home-content'>
@@ -24,7 +25,19 @@ const Home = () => {
         
  
         </header>
+        recent tranaction
       </div>
+      <RightSideBar
+          user={loggedIn}
+          transaction = {{}}
+          banks={[{currentBalance:123.50}, {currentBalance:500}]}
+          />
+
+     
+      
+      
+
+
     </section>
     
   )
